@@ -210,7 +210,7 @@ def run_cli_list_patches(
         cmd.append("--with-versions")
     if with_options:
         cmd.append("--with-options")
-    cmd.append(mpp_path)
+    cmd.append(f"--patches={mpp_path}")
     print(f"[INFO] Listing patches via CLI:\n{' '.join(cmd)}")
     proc = subprocess.run(
         cmd, capture_output=True, text=True, encoding="utf-8", errors="replace"
@@ -697,7 +697,7 @@ def build_patch_command(
     Build the revanced-cli patch command.
     Keep -e/--ei adjacent to its -O options for clarity.
     """
-    cmd = ["java", "-jar", cli_jar, "patch", "-p", mpp_path]
+    cmd = ["java", "-jar", cli_jar, "patch", f"--patches={mpp_path}"]
     if exclusive:
         cmd.append("--exclusive")
 
