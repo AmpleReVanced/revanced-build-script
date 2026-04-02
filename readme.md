@@ -33,7 +33,7 @@ python build.py --apk /path/to/app.apk --package com.example.app --include-unive
 ```
 
 What happens:
-- Downloads the latest ReVanced CLI JAR and patches `.rvp` into `out/`
+- Downloads the latest ReVanced CLI JAR and patches `.mpp` into `out/`
 - Lists compatible patches for the given package (plus universal patches if `--include-universal`)
 - Opens an interactive checklist (Space to select, Enter to confirm)
 - If a patch has options, you’ll be prompted to set values (uses defaults if you skip)
@@ -75,7 +75,7 @@ python build.py --apk ~/Downloads/KakaoTalk.apk --package com.kakao.talk --inclu
 - Java check: runs `java -version` to ensure Java is available
 - Downloads:
   - Latest ReVanced CLI (JAR)
-  - Latest ReVanced patches bundle (`.rvp`)
+  - Latest ReVanced patches bundle (`.mpp`)
 - Lists patches via `revanced-cli list-patches` (with packages, versions, and options)
 - Parses “Index/Name/Description/Enabled/Options/Compatible packages” output
 - Interactive selection (Space to toggle, Enter to confirm)
@@ -111,7 +111,7 @@ python build.py --apk ~/Downloads/KakaoTalk.apk --package com.kakao.talk --inclu
 ## Output
 
 - Downloads saved to: `output/` (or the directory you specify with `--output`)
-  - `revanced-cli-*.jar` and `patches-*.rvp`
+  - `revanced-cli-*.jar` and `patches-*.mpp`
   - `patched.apk` after a successful run with `--run`
 
 ## Notes
